@@ -6,8 +6,8 @@
 This project analyzes lipstick products to understand product prices, brands, ratings, and customer preferences.
 
 ## 2. Demo Link
-- Dashboard: [Insert your dashboard link]
-- GitHub: [Insert your repository link]
+- git : 
+  
 
 ## 3. Table of Contents
 - Business Understanding
