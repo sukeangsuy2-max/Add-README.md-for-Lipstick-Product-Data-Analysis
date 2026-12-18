@@ -6,7 +6,7 @@
 This project analyzes lipstick products to understand product prices, brands, ratings, and customer preferences.
 
 ## 2. Demo Link
-- git : 
+- git :(https://github.com/sukeangsuy2-max/Add-README.md-for-Lipstick-Product-Data-Analysis/tree/main)
   
 
 ## 3. Table of Contents
